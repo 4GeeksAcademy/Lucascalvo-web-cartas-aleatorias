@@ -2,10 +2,7 @@
 
 body{
     background: white;
-    display: flex;
-  justify-content: center;
-  align-items: center;
-  margin-top: 60px;
+    margin-top: 60px;
 }
 
 .container {
@@ -16,7 +13,6 @@ body{
 .card {
   width: 400px;
   height:500px;
-  border-radius: 8px;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -24,6 +20,7 @@ body{
   font-weight: bold;
   background-color: white;
   margin: 10px;
+  border-radius: 20px;
 }
 
 .heart,
@@ -36,6 +33,25 @@ body{
 .club {
   color: black;
 }
+.center {
+  font-size:100px;
+}
+
+.corner {
+  position: absolute;
+  font-size: 80px
+}
+
+.top-left {
+  top: 2px;
+  left: 4px;
+}
+
+.bottom-right {
+  bottom: 2px;
+  right: 4px;
+}
+
 button {
   padding: 10px 20px;
   border: none;
