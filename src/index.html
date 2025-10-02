@@ -14,6 +14,8 @@
 
 <body>
   <!-- Write your HTML code here, you can delete everything withing the body tags -->
+  <div class="main-container">
+
   <div class="container">
     <div id="carta" class="card">
       <div class="corner top-left" id="cornerTop"></div>
@@ -21,7 +23,21 @@
       <div class="corner bottom-right" id="cornerBottom"></div>
     </div>
     <button id="btn">Cambiar Carta</button>
+    </div>
+    <div class="controls">
+      <label>
+        Ancho:
+        <input type="number" id="widthInput" value="x">
+      </label>
+      <label>
+        Alto:
+        <input type="number" id="heightInput" value="x">
+      </label>
+      <button id="resizeBtn">Cambiar tamaño</button>
+    </div>
   </div>
+  
+  
 
   <!-- Do not delete this script tag, this is what connects your HTML with the Javascript code -->
   <script type="module" src="/app.js"></script>

@@ -1,14 +1,19 @@
 @import "bootstrap/dist/css/bootstrap.min.css";
 
 body{
-    background: #0B6623  ;
+    background: #0B6623;
     margin: 10%;
+}
+.main-container {
+  display: flex;
+  align-items: flex-start;
 }
 
 .container {
   display: flex;
-  flex-direction: column;
   align-items: center;
+  margin-bottom: 20px;
+  flex-direction: column;
 }
 .card {
   width: 400px;
@@ -61,4 +66,18 @@ button {
   color: black;
   margin-top: 20px;
   font-style: italic;
+
+}
+.controls {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  display: flex;
+  gap: 20px;
+
+}
+
+.controls label {
+  font-weight: 700;
+  color: #333;
 }

@@ -36,8 +36,20 @@ function generarCarta() {
   centerValue.textContent = valor;
 }
 
+const widthInput = document.getElementById("widthInput");
+const heightInput = document.getElementById("heightInput");
+const resizeBtn = document.getElementById("resizeBtn");
+
+function cambiarTamaño() {
+  const ancho = widthInput.value;
+  const alto = heightInput.value;
+  carta.style.width = ancho + "px";
+  carta.style.height = alto + "px";
+}
 
 btn.addEventListener("click", generarCarta);
+resizeBtn.addEventListener("click", cambiarTamaño);
+
 
 generarCarta();
 
